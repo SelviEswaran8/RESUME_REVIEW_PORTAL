@@ -1,0 +1,30 @@
+﻿John Doe - Senior Full Stack Developer
+
+TECHNICAL SKILLS:
+Languages: JavaScript, TypeScript, Python, Java, C++, Go, Rust, Kotlin, Swift
+Frontend: React, Vue.js, Angular, Bootstrap, Tailwind, Webpack, Material-UI, Gulp
+Backend: Node.js, Express.js, Django, Flask, Spring Boot, FastAPI, ASP.NET, Laravel
+Database: MongoDB, PostgreSQL, MySQL, Oracle, SQL, Redis, Firebase, Elasticsearch
+Cloud: AWS, Azure, Google Cloud, Heroku, Vercel, Netlify, Docker, Kubernetes
+DevOps: Docker, Kubernetes, Jenkins, GitLab, GitHub, Git, CircleCI, Travis, AWS
+Tools: Git, GitHub, GitLab, Jira, Slack, Figma, Postman, REST, GraphQL, API
+Data: Machine Learning, Data Science, Power BI, Tableau, Pandas, TensorFlow
+Mobile: React Native, Flutter, Android, iOS, Xamarin, Swift, Objective-C
+CMS: WordPress, Drupal, Shopify, Salesforce, WooCommerce
+Other: Agile, Scrum, Microservices, OOP, REST, API Development
+
+EXPERIENCE:
+Senior Full Stack Developer at TechCorp (2022-Present)
+- Led React and Node.js development projects
+- Implemented Docker and Kubernetes infrastructure  
+- Built REST and GraphQL APIs with Express
+- Designed MongoDB database schemas
+
+Full Stack Developer at StartupXYZ (2020-2022)
+- Developed React frontend and Node.js backend
+- Deployed to AWS with EC2 and RDS
+- Created CI/CD pipelines with Jenkins
+- Implemented JWT authentication
+
+EDUCATION:
+Bachelor of Science in Computer Science, University of Technology (2018)
